@@ -1,0 +1,3 @@
+[List your property](https://b.staynia.com/property-listing/) | [Hotels](https://b.staynia.com/hotels/) | [Resorts](https://b.staynia.com/resorts/) | [HomeStay](https://b.staynia.com/homestays/) | [B&Bs](https://b.staynia.com/bnb/) | [Apartments](https://b.staynia.com/apartments/) | [Villas](https://b.staynia.com/villas/) | [Hostels](https://b.staynia.com/hostels/)
+
+[Privacy Policy](https://b.staynia.com/privacy-policy/) | [Terms & Conditions](https://b.staynia.com/terms-conditions/) | [Disclaimer](https://b.staynia.com/disclaimer/) | [Cancellation & Refund Policy](https://b.staynia.com/cancellation-refund-policy/) | [Cookies Policy](https://b.staynia.com/cookies-policy/) | [About](https://b.staynia.com/about-us/) | [Contact](https://b.staynia.com/contact-us/)
