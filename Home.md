@@ -1,1 +1,2 @@
-Welcome to the Hotels wiki!
+List of blog post
+
